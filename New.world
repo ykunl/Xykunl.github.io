@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YKUNL Portfolio</title>
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+        /* Style for the character image */
+        .avatar {
+            width: 150px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h1 { font-size: 2.5rem; letter-spacing: 2px; }
+        .bio { color: #888; margin-bottom: 5px; }
+        .status-box {
+            border: 1px solid #333;
+            width: 250px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .links { margin-top: 20px; }
+        .links a { color: white; text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+
+    <img src="Picsart_25-05-01_17-51-27-367.png" alt="Roblox Avatar" class="avatar">
+
+    <h1>ROBLOX SCRIPTER</h1>
+    
+    <p class="bio">I build Roblox games and scripting systems.</p>
+    <p class="bio">Part time yt shorts creator</p>
+    
+    <div class="status-box">
+        <p>🟢 Open to Work</p>
+        <p style="color: #666; font-size: 0.9rem;">Available daily</p>
+    </div>
+
+    <div class="links">
+        <a href="#">Roblox</a> | <a href="#">Discord</a> | <a href="#">X</a>
+    </div>
+
+</body>
+</html>
